@@ -1,0 +1,483 @@
+style.css
+* {
+    margin: 0;
+    padding: 0;
+   
+  
+}
+html{ scroll-behavior: smooth;
+}    
+
+.section-p1{
+  padding: 40px 80px;
+} 
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff9c0;
+    color: #353101;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+    p {
+        font-size: 16px;
+        margin-bottom: 20px;
+        text-align: center; 
+}
+h1,h2,h3{
+    font-family: 'Sitka', 'Times', serif; 
+    line-height: 1.5;
+}
+
+
+button:hover{ 
+    background-color: #063c60;
+} 
+.linija{ display: none;
+}
+
+
+#header{
+    position: fixed;
+    top: 0;
+    right: 0%;
+    left:0%;
+    width: 95%;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+    background-color: rgb(255, 252, 197);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.leva-strana{ display:flex;
+    align-items: center;
+}
+.logo img{ width: 70px;
+    height: 70px;
+    border-radius:60%;
+    margin-right: 2rem;
+}
+.Smith-Associates h1 { font-size: 30px;
+    font-weight: bold;
+    padding: 0px 0px;
+}
+.podnaslov{ font-family: 'Roboto';
+    font-size: 14px;
+    color: #4d4816;
+    flex-direction: column;
+    margin-top: -10%;
+    margin-bottom: 10%;
+    text-align: left;
+}
+.navigacija{ list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.navigacija li a{ text-decoration: none;
+    color: #353101;
+    font-weight: 500;
+    transition: all 0.3s ease;
+} 
+/*Hero*/
+
+#hero-sekcija {
+    margin-top: 60px;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    overflow: hidden;
+}
+.hero-slika {
+    width: 100vw;
+    height: 60vh;
+    background-image: url(../IMG/hero3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+     padding:40px 60px;      
+    position: relative;
+}  
+.hero-slika::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2); 
+    z-index: 0;
+}
+.hero-slika h1,
+.hero-slika h3,
+.hero-slika p,
+.hero-slika .button {
+    position: relative;
+    z-index: 2;
+}
+.display{
+    font-size: 52px;
+    margin-bottom: 1px;
+    color: #c7bf64;
+   
+}
+#hero-sekcija h3 {
+    margin-top: 0px;
+    margin-bottom: 50px;
+    font-size: 28px;
+    color: #c7bf64;
+    font-weight: 300;
+}
+#hero-sekcija p {
+        line-height: 1.5;
+        max-width: 600px;
+        color:#e7e19e;
+        font-weight: 300;
+        margin-bottom: 20px;
+        width: 35% ;
+        text-align: left;
+ }       
+
+/*Button*/
+button {
+    background-color: #001f33;
+    color: #e7e19e;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}  
+nav a:hover{ 
+    background-color: #d2c860;
+    color: #fffde2;
+    padding: 10px 15px;
+    border-radius: 5px;
+} 
+.button{ width: 200px;
+}
+
+/*Sekcija*/
+
+main{
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.sekcija1 h2{
+    font-size: 28px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+.sekcija2 h2{font-size: 28px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+.sekcija4 h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+    color:#292201 ;
+}
+.sekcija1 p {
+    line-height: 1.5;
+    color:#292201 ;
+    padding: 0px 14%;
+    
+}
+.sekcija2 p {
+    line-height: 1.5;
+}
+.sekcija3 p {
+    line-height: 1.5;
+}
+.sekcija4 p {
+    line-height: 1.5;
+    color: #7b7246;
+}
+   
+/*Sekcija 2- usluge*/
+
+.sekcija2 {
+  padding: 10px 40px;
+  text-align: center;
+  background-color: rgb(34, 31, 0);
+  color: #f1eec4;
+}
+
+.sekcija2 h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #ede47f;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0px 0px;
+  padding: 0px 20px;
+}
+
+.service-item {
+  background-color: transparent;
+  border-radius: 8px;
+  text-align: center;
+  padding: 0%;
+}
+
+.service-item img {
+  width: 90%;
+  max-width: 440px;
+  height: 60%;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.service-item p {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 8px;
+  color: #ede47f;
+}
+
+.cta-button {
+  background-color: #001f33;
+  color: #e7e19e;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  margin-top: 30px;
+}
+
+
+
+/*sekcija 3 */
+
+.sekcija3 {
+    padding: 0px 0px;
+    text-align: center;
+}
+
+.sekcija3 h3 {
+    padding: 5px 0px;
+    color: #333;
+    font-size: 28px;
+    width: 73vw;
+}
+
+.carousel-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: 40px auto;
+    max-width: 900px;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.carousel-content {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.quote-source {
+    font-style: italic;
+    color: #565151;
+}
+
+/*  strelice */
+
+.carousel-arrow.left {
+    background-color: #d0be65;
+    color: #ffffff;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-arrow.right {
+    background-color: #d0be65;
+    color: #ffffff;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.carousel-arrow:hover {
+    background-color: #001f33;
+}
+.carousel-dots {
+    margin-top: 20px;
+}
+
+
+/*sekcija 4 */
+
+.team-grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.sekcija4 h4 { color: #e7ecaf;
+    }
+.placeholder-za-sliku {
+    background:  rgb(49, 45, 2);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 220px;
+    text-align: center;
+}
+
+.placeholder-za-sliku img {
+    width: 100%;
+    border-radius: 10px;
+    
+}
+
+.više-info-link { color: #50b1c2;
+    
+}
+
+#footer {
+  background-color: rgb(34, 31, 0);
+  color: #f0e9a3;
+  width: 100vw;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.footer-levo {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-link ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-link ul li {
+  margin-bottom: 10px;
+}
+
+.footer-link ul li a {
+  color: #f0e9a3;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-link ul li a:hover {
+  color: #d2cd28;
+}
+
+.footer-kontakti {
+  font-size: 16px;
+}
+
+.footer-kontakti p {
+  margin: 6px 0;
+}
+
+.footer-mreže {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-mreže img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-brending {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  text-align: left;
+}
+
+.footer-brending img {
+  text-align: center;
+  width: 400px;
+  height: auto;
+  margin-top: 25%;
+}
+
+.footer-brending-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.footer-brending-text h1 {
+  font-size: 28px;
+  margin: 0;
+  color: #fff;
+}
+
+.footer-brending-text .podnaslov {
+  font-size: 16px;
+  margin-top: 5px;
+  color: #ddd;
+}
+
+.footer-linija {
+  width: 100%;
+  height: 1px;
+  background-color: #f0e9a3;
+  margin: 40px 0 20px 0;
+  flex-basis: 100%;
+}
+
+.footer-copyright {
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  color: #f0e9a3 ;
+}
+
+
+
+
+
+    
+
